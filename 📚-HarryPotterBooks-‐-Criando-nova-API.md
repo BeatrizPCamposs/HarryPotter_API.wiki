@@ -3,7 +3,7 @@
 `Resposta em formato JSON`
 
 ## 🔗 URL do vídeo mostrando a funcionalidade da API
-* [Link de acesso ao vídeo](https://youtu.be/VSSZjv5GxnA)
+* [Link de acesso ao vídeo](https://www.youtube.com/watch?v=Ljm41COBdS8)
 
 ## 📒 Métodos Disponíveis
   * `GET:` Permite a consulta de dados (consulta de livros disponíveis).
