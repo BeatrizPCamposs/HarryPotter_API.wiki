@@ -4,3 +4,4 @@
   * [PotteDB - Antiga API](https://github.com/BeatrizPCamposs/HarryPotter_API/wiki#-potterdb---antiga-api)
   * [Mapa de Navegação](https://github.com/BeatrizPCamposs/HarryPotter_API/wiki#%EF%B8%8F-mapa-de-navega%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o)
   * [Protótipo da Aplicação](https://github.com/BeatrizPCamposs/HarryPotter_API/wiki#pushpin-prot%C3%B3tipo-da-aplica%C3%A7%C3%A3o)
+* [HarryPotterBooks - Criando API](https://github.com/BeatrizPCamposs/HarryPotter_API.wiki.git)
